@@ -1,0 +1,17 @@
+# Secrets and local config
+*.pem
+*.key
+.env
+.env.*
+config.yaml
+
+# Data
+*.db
+*.db-*
+data/
+logs/
+
+# Python and OS
+__pycache__/
+.venv/
+.DS_Store
